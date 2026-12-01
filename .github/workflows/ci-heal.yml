@@ -23,7 +23,8 @@ jobs:
   heal:
     if: >
       github.event.workflow_run.conclusion == 'failure' &&
-      !startsWith(github.event.workflow_run.head_branch, 'ci-heal/')
+      !startsWith(github.event.workflow_run.head_branch, 'ci-heal/') &&
+      github.event.workflow_run.name == 'CI'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/setup-python@v5

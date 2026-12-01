@@ -1,1 +1,5 @@
 .venv/
+.ci-venv/
+.verify-venv-*/
+.pytest_cache/
+__pycache__/
